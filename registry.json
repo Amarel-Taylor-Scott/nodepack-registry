@@ -1,0 +1,246 @@
+{
+  "candidate_count": 22,
+  "generated_by": "nodepack-registry/rebuild.py",
+  "node_count": 13,
+  "nodes": [
+    {
+      "capabilities": [
+        "text.compress-stopwords"
+      ],
+      "description": "Compress prompt text by dropping filler words at an explicit aggressiveness level while protecting negations, code spans, and technical tokens.",
+      "entrypoint": "caveman.ung_nodes:compress_text",
+      "node_id": "amarel.caveman.compress-text",
+      "node_spec_digest": "sha256:695ea831594998750658527591bc29351596798f6ce381caefc0fe1db8ebdae9",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.caveman-node-pack",
+      "repo": "caveman"
+    },
+    {
+      "capabilities": [
+        "text.estimate-tokens"
+      ],
+      "description": "Estimate the LLM token count of text without any tokenizer dependency.",
+      "entrypoint": "caveman.ung_nodes:estimate_token_count",
+      "node_id": "amarel.caveman.estimate-tokens",
+      "node_spec_digest": "sha256:5abbb98ff0584e4e95dddc189209cfe41823ad2a56d317f5d3feff3ab7e9a241",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.caveman-node-pack",
+      "repo": "caveman"
+    },
+    {
+      "capabilities": [
+        "logs.filter-records"
+      ],
+      "description": "Keep records matching one transparent key=value, comparison, or existence expression.",
+      "entrypoint": "logfmt_tool.ung_nodes:filter_logfmt_records",
+      "node_id": "amarel.logfmttool.filter-records",
+      "node_spec_digest": "sha256:b1609b1538e4f3bcbb237a1d625112494ca310811146b75f54b027a276fb2fc6",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.logfmttool-node-pack",
+      "repo": "logfmt-tool"
+    },
+    {
+      "capabilities": [
+        "logs.format-logfmt"
+      ],
+      "description": "Serialize structured records back to logfmt lines.",
+      "entrypoint": "logfmt_tool.ung_nodes:format_logfmt",
+      "node_id": "amarel.logfmttool.format-logfmt",
+      "node_spec_digest": "sha256:2e9942a04b7dca73c60eda5d15b1220eb324f9046501f273a26523409a262709",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.logfmttool-node-pack",
+      "repo": "logfmt-tool"
+    },
+    {
+      "capabilities": [
+        "logs.parse-logfmt"
+      ],
+      "description": "Parse logfmt key=value log lines into structured records.",
+      "entrypoint": "logfmt_tool.ung_nodes:parse_logfmt",
+      "node_id": "amarel.logfmttool.parse-logfmt",
+      "node_spec_digest": "sha256:833e8ea3d853cd367525e56a03665907896b09915b7c76a338873b14631ee4df",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.logfmttool-node-pack",
+      "repo": "logfmt-tool"
+    },
+    {
+      "capabilities": [
+        "logs.profile-records"
+      ],
+      "description": "Profile key presence, distinct counts, and top values across records.",
+      "entrypoint": "logfmt_tool.ung_nodes:profile_records",
+      "node_id": "amarel.logfmttool.profile-records",
+      "node_spec_digest": "sha256:f9d4eef1a2cf0b9666212ec11cd5e260d3d27e9254e05e4a57eb7caf9174ada4",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.logfmttool-node-pack",
+      "repo": "logfmt-tool"
+    },
+    {
+      "capabilities": [
+        "logs.project-keys"
+      ],
+      "description": "Project each record onto an explicit key list.",
+      "entrypoint": "logfmt_tool.ung_nodes:select_keys",
+      "node_id": "amarel.logfmttool.select-keys",
+      "node_spec_digest": "sha256:d8dc58c5f8a7155f78e4845c87acd38bc20e9457d3a85eadb5394d3fd1cb7041",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.logfmttool-node-pack",
+      "repo": "logfmt-tool"
+    },
+    {
+      "capabilities": [
+        "scores.calibrate"
+      ],
+      "description": "Normalize raw scores onto a common footing with an explicit method.",
+      "entrypoint": "rrfuse.ung_nodes:calibrate_scores",
+      "node_id": "amarel.rrfuse.calibrate-scores",
+      "node_spec_digest": "sha256:e887fb5cc9b90b2cd3c3e6e704f2a42339b6d49c766ad1d4147d2b00b963783b",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.rrfuse-node-pack",
+      "repo": "rrfuse"
+    },
+    {
+      "capabilities": [
+        "ranking.fuse-borda"
+      ],
+      "description": "Fuse best-first rankings by deterministic Borda count.",
+      "entrypoint": "rrfuse.ung_nodes:fuse_borda",
+      "node_id": "amarel.rrfuse.fuse-borda",
+      "node_spec_digest": "sha256:71128b0fc31e6b3a98213cd5b654bf6dcd1f2835d9fa1d82d0e971d58a3853e0",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.rrfuse-node-pack",
+      "repo": "rrfuse"
+    },
+    {
+      "capabilities": [
+        "ranking.fuse-reciprocal"
+      ],
+      "description": "Fuse best-first rankings by reciprocal rank without assuming comparable score scales.",
+      "entrypoint": "rrfuse.ung_nodes:fuse_rrf",
+      "node_id": "amarel.rrfuse.fuse-rrf",
+      "node_spec_digest": "sha256:2adb6e7d17ebdc58aa582e18694bb735a1c57df9cc0b7a10db45fa2cda03024b",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.rrfuse-node-pack",
+      "repo": "rrfuse"
+    },
+    {
+      "capabilities": [
+        "ranking.measure-kendall-tau"
+      ],
+      "description": "Compute Kendall tau agreement between two rankings of the same items.",
+      "entrypoint": "rrfuse.ung_nodes:measure_kendall_tau",
+      "node_id": "amarel.rrfuse.measure-kendall-tau",
+      "node_spec_digest": "sha256:8dbe55e289d6de8d8bfd6977b3d5c2bdd8981a486754c4eed26297a77d352c5d",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.rrfuse-node-pack",
+      "repo": "rrfuse"
+    },
+    {
+      "capabilities": [
+        "ranking.measure-ndcg"
+      ],
+      "description": "Compute normalized discounted cumulative gain at a declared cutoff.",
+      "entrypoint": "rrfuse.ung_nodes:measure_ndcg",
+      "node_id": "amarel.rrfuse.measure-ndcg",
+      "node_spec_digest": "sha256:ff3ebaa818002d6a1f62d7a4d8ac4c5887e9605d1910b22281984970f1567ae1",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.rrfuse-node-pack",
+      "repo": "rrfuse"
+    },
+    {
+      "capabilities": [
+        "ranking.pareto-front"
+      ],
+      "description": "Expose the nondominated item front across multiple rankers.",
+      "entrypoint": "rrfuse.ung_nodes:rank_pareto_front",
+      "node_id": "amarel.rrfuse.pareto-front",
+      "node_spec_digest": "sha256:fae25315de671d49c11f903513bd5ec5f1c491990245847fe13cad9f51015ece",
+      "node_version": "1.0.0",
+      "pack_id": "amarel.rrfuse-node-pack",
+      "repo": "rrfuse"
+    }
+  ],
+  "pack_count": 3,
+  "packs": [
+    {
+      "admission": {
+        "admitted_node_count": 2,
+        "all_admitted": true,
+        "decision_total": 8,
+        "snapshot_digest": "sha256:010b8162e8a95c70e42be7e1b9b1397d6adf92d6dc884163c4b82e0f3a6e3ea3"
+      },
+      "admitted": true,
+      "candidate_count": 4,
+      "capabilities": [
+        "text.compress-stopwords",
+        "text.estimate-tokens"
+      ],
+      "license": "MIT",
+      "node_count": 2,
+      "pack_digest": "sha256:76edf3e638454330132ff4fd71898f01df2632aab1932ba441cf0ddc00c7dde9",
+      "pack_id": "amarel.caveman-node-pack",
+      "pack_version": "0.1.0",
+      "path": "caveman/nodepack",
+      "registry_digest": "sha256:e71dc981198ced97605c57542fcc1271a95a92dd75d05646efd6402120b0d0ca",
+      "registry_id": "registry.amarel.caveman",
+      "repo": "caveman",
+      "source": "https://github.com/Amarel-Taylor-Scott/caveman"
+    },
+    {
+      "admission": {
+        "admitted_node_count": 5,
+        "all_admitted": true,
+        "decision_total": 40,
+        "snapshot_digest": "sha256:a91cdb47968103a312fa017369f8f190c7de3021a514638e198cb089d7c22287"
+      },
+      "admitted": true,
+      "candidate_count": 8,
+      "capabilities": [
+        "logs.filter-records",
+        "logs.format-logfmt",
+        "logs.parse-logfmt",
+        "logs.profile-records",
+        "logs.project-keys"
+      ],
+      "license": "MIT",
+      "node_count": 5,
+      "pack_digest": "sha256:894396642e13df0e9b684437845f06a382a065d3289be02b10c3334b6f57ac30",
+      "pack_id": "amarel.logfmttool-node-pack",
+      "pack_version": "0.1.0",
+      "path": "logfmt-tool/nodepack",
+      "registry_digest": "sha256:868573679ef3696c79fc61f576f91624674c09aaf00b1880619fadc4006a3b9b",
+      "registry_id": "registry.amarel.logfmttool",
+      "repo": "logfmt-tool",
+      "source": "https://github.com/Amarel-Taylor-Scott/logfmt-tool"
+    },
+    {
+      "admission": {
+        "admitted_node_count": 6,
+        "all_admitted": true,
+        "decision_total": 60,
+        "snapshot_digest": "sha256:7dd756245c8608077325749e6471fa93b8bd07bb0e6ec79307674e6b676361d5"
+      },
+      "admitted": true,
+      "candidate_count": 10,
+      "capabilities": [
+        "ranking.fuse-borda",
+        "ranking.fuse-reciprocal",
+        "ranking.measure-kendall-tau",
+        "ranking.measure-ndcg",
+        "ranking.pareto-front",
+        "scores.calibrate"
+      ],
+      "license": "MIT",
+      "node_count": 6,
+      "pack_digest": "sha256:d861eff9b227c5962dc133af4048928ed721ccdadb1112dcf225ea612b27327d",
+      "pack_id": "amarel.rrfuse-node-pack",
+      "pack_version": "0.1.0",
+      "path": "rrfuse/nodepack",
+      "registry_digest": "sha256:de696d1207272fd489fe0412b46483ceebe4dfa53f993c6de0c5f81dd5d35d90",
+      "registry_id": "registry.amarel.rrfuse",
+      "repo": "rrfuse",
+      "source": "https://github.com/Amarel-Taylor-Scott/rrfuse"
+    }
+  ],
+  "portfolio_registry_version": "0.1"
+}

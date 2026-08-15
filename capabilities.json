@@ -1,0 +1,45 @@
+{
+  "capabilities": {
+    "logs.filter-records": [
+      "amarel.logfmttool.filter-records"
+    ],
+    "logs.format-logfmt": [
+      "amarel.logfmttool.format-logfmt"
+    ],
+    "logs.parse-logfmt": [
+      "amarel.logfmttool.parse-logfmt"
+    ],
+    "logs.profile-records": [
+      "amarel.logfmttool.profile-records"
+    ],
+    "logs.project-keys": [
+      "amarel.logfmttool.select-keys"
+    ],
+    "ranking.fuse-borda": [
+      "amarel.rrfuse.fuse-borda"
+    ],
+    "ranking.fuse-reciprocal": [
+      "amarel.rrfuse.fuse-rrf"
+    ],
+    "ranking.measure-kendall-tau": [
+      "amarel.rrfuse.measure-kendall-tau"
+    ],
+    "ranking.measure-ndcg": [
+      "amarel.rrfuse.measure-ndcg"
+    ],
+    "ranking.pareto-front": [
+      "amarel.rrfuse.pareto-front"
+    ],
+    "scores.calibrate": [
+      "amarel.rrfuse.calibrate-scores"
+    ],
+    "text.compress-stopwords": [
+      "amarel.caveman.compress-text"
+    ],
+    "text.estimate-tokens": [
+      "amarel.caveman.estimate-tokens"
+    ]
+  },
+  "capability_count": 13,
+  "portfolio_capabilities_version": "0.1"
+}
