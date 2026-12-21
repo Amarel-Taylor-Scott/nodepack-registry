@@ -44,6 +44,12 @@ admission verdicts come verbatim from each pack's committed proof.
 
 <!-- REGISTRY:END -->
 
+## Analog 0-100 Calibration and Multi-Silo Org Brain Integration
+
+- **Continuous calibration**: Combine committed compiler-admission verdicts in `registry.json` with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when routing agent tasks across multi-repo capabilities.
+- **Agent discovery files**: Machine-readable agent metadata lives in [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
+- **Multi-Silo Org Brain**: Index this capability registry inside a unified workspace graph with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator), or explore the free Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
+
 ## License
 
 MIT.
