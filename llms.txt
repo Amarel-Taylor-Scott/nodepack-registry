@@ -19,4 +19,4 @@
 - Nodepack generator: https://github.com/Amarel-Taylor-Scott/nodepacker
 - Universal Node Graph: https://github.com/Amarel-Taylor-Scott/universal-node-graph-flexible-solutioning
 - Local Multi-Silo Org Brain generator: https://github.com/Amarel-Taylor-Scott/org-brain-generator
-- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

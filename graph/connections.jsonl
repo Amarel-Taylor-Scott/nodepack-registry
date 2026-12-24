@@ -1,0 +1,12 @@
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry", "to": "github:Amarel-Taylor-Scott/logfmt-tool", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry", "to": "github:Amarel-Taylor-Scott/nodepacker", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry", "to": "github:Amarel-Taylor-Scott/universal-node-graph-flexible-solutioning", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry/README.md#analog-0-100-calibration-and-multi-silo-org-brain-integration", "to": "github:Amarel-Taylor-Scott/nodepack-registry", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry/README.md#files", "to": "github:Amarel-Taylor-Scott/nodepack-registry", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry/README.md#packs", "to": "github:Amarel-Taylor-Scott/nodepack-registry", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry/README.md#rebuild", "to": "github:Amarel-Taylor-Scott/nodepack-registry", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry/SKILL.md", "to": "github:Amarel-Taylor-Scott/nodepack-registry", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry/rebuild.py", "to": "github:Amarel-Taylor-Scott/nodepack-registry", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/nodepack-registry/tests", "to": "github:Amarel-Taylor-Scott/nodepack-registry", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
