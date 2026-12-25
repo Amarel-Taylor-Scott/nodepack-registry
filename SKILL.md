@@ -35,4 +35,4 @@ Never edit inside `<!-- REGISTRY:BEGIN ... -->` and `<!-- REGISTRY:END -->` by h
 - Combine committed compiler admission proofs (`registry.json`) with continuous `0-100` analog confidence scoring (`70%` default usable confidence floor) when selecting capabilities across silos.
 - Generator CLI: [nodepacker](https://github.com/Amarel-Taylor-Scott/nodepacker)
 - Local Multi-Silo Org Brain: [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)
-- Free hosted Multi-Silo Org Brain and 0-100 Org Grader: https://teleionlabs.com/ and https://app.teleionlabs.com/grader
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
